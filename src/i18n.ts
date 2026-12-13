@@ -8,7 +8,7 @@ const zh = {
   nav: {
     desktop: '下载桌面版',
     desktopShort: '桌面版',
-    desktopHint: '需要 300 页电子书自动翻页、登录态长截图，请使用桌面端。',
+    desktopHint: '需要整本电子书转 PDF、原样整页长截图或登录态网页归档？请使用桌面完整版',
     switchLang: '切换语言',
   },
   intro: {
@@ -87,8 +87,8 @@ const zh = {
   exportLabels: { source: '原文', savedOn: '保存于', footer: '由 CleanArchiver Web 保存' },
   mdSource: '来源',
   footer: {
-    desktopLead: '需要 300 页电子书自动翻页？',
-    desktopLink: '使用桌面完整版',
+    desktopLead: '需要整本电子书转 PDF、原样整页长截图或登录态网页归档？',
+    desktopLink: '请使用桌面完整版',
     openSource: 'MIT 开源',
   },
 }
@@ -101,7 +101,7 @@ const en: Messages = {
   nav: {
     desktop: 'Desktop App',
     desktopShort: 'Desktop',
-    desktopHint: 'Use the desktop app for 300-page e-book auto page-turning and long screenshots of signed-in pages.',
+    desktopHint: 'Need full e-book to PDF, full-page screenshots, or logged-in capture? Use the Desktop App',
     switchLang: 'Switch language',
   },
   intro: {
@@ -180,8 +180,8 @@ const en: Messages = {
   exportLabels: { source: 'Original', savedOn: 'Saved on', footer: 'Saved with CleanArchiver Web' },
   mdSource: 'Source',
   footer: {
-    desktopLead: 'Need 300-page e-book auto page-turning?',
-    desktopLink: 'Get the full desktop app',
+    desktopLead: 'Need full e-book to PDF, full-page screenshots, or logged-in capture?',
+    desktopLink: 'Use the Desktop App',
     openSource: 'MIT open source',
   },
 }
