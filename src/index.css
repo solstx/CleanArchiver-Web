@@ -209,6 +209,14 @@
     color: #111827 !important;
   }
 
+  /* 打印时不要任何过渡：否则从深色主题打印，可能印出过渡到一半的颜色或宽度 */
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
   /* 不管当前是哪套阅读主题，打印一律白底深色字，省墨也清晰 */
   html {
     --ca-bg: #ffffff !important;
